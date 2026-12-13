@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://api.masarbonyan.online; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="theme-color" content="#07211D">
+<title>إحصائيات زوار منصة رُشْد</title>
+<link rel="icon" href="../icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('rushd-theme');document.documentElement.dataset.theme=t==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
+<style>
+:root{--bg:#F6F1E7;--bg2:#EFE6D3;--card:#FFFDF8;--ink:#14231F;--mute:#5A6B66;--line:#E2D6BE;--em:#0E4E45;--em2:#0E7A73;--gold:#B8860B;--gold2:#D4A02A;--gl:#F2D48A;--red:#B42318;--sh:0 1px 2px rgba(10,74,59,.06),0 8px 24px -12px rgba(10,74,59,.18);color-scheme:light}
+[data-theme=dark]{--bg:#07211D;--bg2:#0A2B26;--card:#0D302A;--ink:#EEF5F1;--mute:#A8BDB6;--line:#1E4A42;--em:#34BEA9;--em2:#5FD3C1;--gold:#F2D48A;--gold2:#D4A02A;--gl:#F2D48A;--red:#FF8A80;--sh:0 1px 2px rgba(0,0,0,.3),0 10px 30px -14px rgba(0,0,0,.6);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Almarai,Tajawal,Tahoma,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;z-index:-1;opacity:.5;background:radial-gradient(1200px 500px at 85% -10%,color-mix(in srgb,var(--em2) 18%,transparent),transparent 70%),radial-gradient(900px 420px at 0% 0%,color-mix(in srgb,var(--gold2) 14%,transparent),transparent 70%)}
+.num{font-family:Tajawal,Almarai,sans-serif;font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
+a{color:var(--em)}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:2px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:1280px;margin:0 auto;padding:16px clamp(12px,3vw,28px) 40px}
+</style>
+</head>
+<body>
+<style>
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 0 18px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.brand .lg{width:58px;height:58px;border-radius:50%;background:radial-gradient(circle,#FFFDF7 60%,#F2E6C8);display:grid;place-items:center;box-shadow:0 0 0 3px color-mix(in srgb,var(--gold2) 55%,transparent),var(--sh)}
+.brand img{width:48px;height:48px;object-fit:contain}
+.brand h1{margin:0;font:800 clamp(20px,2.6vw,30px)/1.15 Tajawal,Almarai,sans-serif}
+.brand small{display:block;color:var(--mute);font-size:13px}
+.sp{flex:1}
+.pill{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:700;font-size:14px;box-shadow:var(--sh)}
+.pill:hover{border-color:var(--em)}
+.pill svg{width:18px;height:18px}
+.st{font-size:13px;color:var(--mute);display:inline-flex;align-items:center;gap:6px}
+.dot{width:9px;height:9px;border-radius:50%;background:#9AA;display:inline-block}
+.dot.ok{background:#22C55E;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pl 2s infinite}.dot.no{background:var(--red)}
+@keyframes pl{70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+</style>
+<div class="wrap">
+<header class="top">
+ <a class="brand" href="../"><span class="lg"><img src="logo.webp" alt="شعار منصة رُشد"></span><span><h1>إحصائيات الزوار</h1><small>منصة رُشْد — المرجع المعرفي لضيوف الرحمن</small></span></a>
+ <span class="sp"></span>
+ <span class="st" id="srv"><span class="dot"></span><span>جارٍ فحص خادم الإحصاءات…</span></span>
+ <button class="pill" id="thm" type="button" aria-label="تبديل الوضع الليلي والنهاري"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span id="thmL">الوضع النهاري</span></button>
+ <button class="pill" id="out" type="button" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>خروج</button>
+</header>
+
+<style>
+.login{max-width:460px;margin:6vh auto 0;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:var(--sh);position:relative;overflow:hidden}
+.login::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,var(--em),var(--em2),var(--gold2))}
+.login h2{margin:4px 0 6px;font:800 24px/1.2 Tajawal,sans-serif}
+.login p{margin:0 0 18px;color:var(--mute);font-size:14px}
+.f{display:grid;gap:6px;margin-bottom:14px}.f label{font-weight:700;font-size:14px}
+.f input{min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 14px;font-size:16px}
+.f input:focus{border-color:var(--em);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--em) 25%,transparent)}
+.chk{display:flex;gap:8px;align-items:center;font-size:14px;margin:-4px 0 14px}
+.btn{width:100%;min-height:50px;border:0;border-radius:14px;background:linear-gradient(135deg,var(--em),var(--em2));color:#fff;font-weight:800;font-size:16px;cursor:pointer}
+[data-theme=dark] .btn{color:#06201B}
+.btn[disabled]{opacity:.6;cursor:wait}
+.msg{min-height:22px;margin:12px 0 0;font-size:14px;font-weight:700;color:var(--red)}
+.msg.ok{color:var(--em)}
+.note{margin-top:16px;padding:12px 14px;border-radius:12px;background:var(--bg2);font-size:13px;color:var(--mute)}
+</style>
+<section class="login" id="login" hidden>
+ <h2>دخول المخوّلين</h2>
+ <p>ادخل بحسابك في منظومة مسار. الإحصاءات متاحة لمدير النظام والمشرف العام ومن يحددهم مدير النظام.</p>
+ <form id="lf" novalidate>
+  <div class="f" id="fId"><label for="uid">اسم الدخول (الجوال أو البريد أو اسم المستخدم)</label><input id="uid" autocomplete="username" required></div>
+  <div class="f" id="fPin"><label for="pin">الرمز السري</label><input id="pin" type="password" inputmode="numeric" autocomplete="current-password" required></div>
+  <div class="f" id="fOtp" hidden><label for="otp">رمز التحقق</label><input id="otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6"></div>
+  <label class="chk"><input type="checkbox" id="rem" checked> تذكّر هذا الجهاز (بلا رمز تحقق لمدة 90 يومًا)</label>
+  <button class="btn" id="lb" type="submit">دخول</button>
+  <p class="msg" id="lm" role="status" aria-live="polite"></p>
+ </form>
+ <div class="note">لا تُحفظ بيانات دخولك في هذه الصفحة؛ تُرسل مباشرة إلى خادم مسار، ويُحفظ رمز الجلسة في هذا التبويب فقط.</div>
+</section>
+
+<style>
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:4px 0 18px}
+.seg{display:flex;gap:6px;flex-wrap:wrap;padding:5px;border-radius:16px;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh)}
+.seg button{min-height:40px;padding:0 16px;border:0;border-radius:12px;background:transparent;font-weight:700;font-size:14px;cursor:pointer}
+.seg button[aria-pressed=true]{background:linear-gradient(135deg,var(--em),var(--em2));color:#fff}
+[data-theme=dark] .seg button[aria-pressed=true]{color:#06201B}
+.upd{font-size:13px;color:var(--mute)}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:16px}@media(min-width:640px){.kpis{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(min-width:1180px){.kpis{grid-template-columns:repeat(8,minmax(0,1fr))}}
+.k{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 16px 14px;box-shadow:var(--sh);overflow:hidden}
+.k::after{content:"";position:absolute;inset:auto 0 0;height:4px;background:var(--c)}
+.k .ki{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c)}
+.k .ki svg{width:22px;height:22px}
+.k b{display:block;margin-top:10px;font:800 clamp(22px,2.3vw,32px)/1.05 Tajawal,sans-serif;white-space:nowrap}
+.k span{display:block;margin-top:6px;font-weight:700;font-size:14px}
+.k small{display:block;color:var(--mute);font-size:12.5px;margin-top:2px}
+.k .live{position:absolute;top:16px;inset-inline-end:16px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.card{grid-column:span 12;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:var(--sh)}
+.card h3{display:flex;align-items:center;gap:10px;margin:0 0 14px;font:800 18px/1.2 Tajawal,sans-serif}
+.card h3 .hi{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;background:var(--c,var(--em))}
+.card h3 .hi svg{width:19px;height:19px}
+.card h3 small{margin-inline-start:auto;color:var(--mute);font:700 12.5px Almarai,sans-serif}
+@media(min-width:900px){.s6{grid-column:span 6}.s4{grid-column:span 4}.s8{grid-column:span 8}}
+.chart{width:100%;height:280px;display:block;direction:ltr}
+.lg2{display:flex;gap:16px;justify-content:center;font-size:13px;color:var(--mute);margin-top:6px}
+.lg2 i{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-1px;margin-inline-end:5px}
+.rows{display:grid;gap:2px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,38%) auto;gap:10px;align-items:center;padding:8px 2px;border-bottom:1px dashed var(--line);font-size:14px}
+.row:last-child{border-bottom:0}
+.row .l{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.row .t{height:8px;border-radius:99px;background:var(--bg2);overflow:hidden}
+.row .t i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--em),var(--gold2))}
+.row .n{font-weight:800;min-width:42px;text-align:end}
+.row .n small{display:block;font-weight:700;color:var(--mute);font-size:11.5px}
+.cc{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:4px 22px}
+.cc .row{grid-template-columns:28px minmax(84px,1fr) minmax(40px,26%) auto}
+.flag{width:28px;height:21px;border-radius:4px;object-fit:cover;box-shadow:0 0 0 1px var(--line)}
+.flag.unk{display:grid;place-items:center;background:var(--bg2);font-size:12px}
+.devs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.dv{border-radius:16px;background:var(--bg2);padding:14px;text-align:center}
+.dv svg{width:28px;height:28px;color:var(--em)}
+.dv b{display:block;font:800 26px/1.1 Tajawal,sans-serif;margin-top:6px}
+.dv span{font-size:13px;color:var(--mute)}
+.ring{display:flex;justify-content:center;margin:2px 0 12px}
+.none{padding:22px;text-align:center;color:var(--mute);font-size:14px}
+.err{background:color-mix(in srgb,var(--red) 10%,var(--card));border:1px solid color-mix(in srgb,var(--red) 40%,transparent);color:var(--ink);border-radius:18px;padding:18px;margin:10px 0 18px}
+.err b{color:var(--red)}
+.foot{margin-top:22px;text-align:center;font-size:12.5px;color:var(--mute)}
+.skel{background:linear-gradient(90deg,var(--bg2),color-mix(in srgb,var(--bg2) 60%,var(--card)),var(--bg2));background-size:200% 100%;animation:sk 1.2s infinite;border-radius:10px;min-height:16px}
+@keyframes sk{to{background-position:-200% 0}}
+</style>
+<main id="dash" hidden>
+ <div class="bar">
+  <div class="seg" role="group" aria-label="الفترة">
+   <button type="button" data-d="0" aria-pressed="false">اليوم</button>
+   <button type="button" data-d="7" aria-pressed="false">آخر 7 أيام</button>
+   <button type="button" data-d="30" aria-pressed="true">آخر 30 يومًا</button>
+   <button type="button" data-d="90" aria-pressed="false">آخر 90 يومًا</button>
+   <button type="button" data-d="365" aria-pressed="false">آخر سنة</button>
+  </div>
+  <button class="pill" id="rf" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 3v6h-6"/></svg>تحديث</button>
+  <span class="upd" id="upd"></span>
+ </div>
+ <div id="body"></div>
+ <p class="foot">زيارات منصة رُشد وحدها — عدّاد مجهول الهوية بلا ملفات تعريف ارتباط، ولا يعمل مع «عدم التتبع». البلد تقريبي من المنطقة الزمنية للمتصفح.</p>
+</main>
+</div>
+
+<script>
+{
+const A='https://api.masarbonyan.online/exec',$=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const N=n=>Number(n||0).toLocaleString('en');
+const ss={get:k=>{try{return sessionStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{v==null?sessionStorage.removeItem(k):sessionStorage.setItem(k,v)}catch(e){}}};
+const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}};
+const rpc=(fn,args)=>fetch(A,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({action:'rpc',fn,args}),credentials:'omit',referrerPolicy:'no-referrer'}).then(r=>r.json()).then(j=>{if(!j||!j.ok)throw new Error((j&&j.error)||'تعذّر الاتصال بالخادم.');return j.data});
+const I={eye:'<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/>',users:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/>',plus:'<path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6M23 11h-6"/>',walk:'<circle cx="13" cy="4" r="2"/><path d="M7 21l3-6 3 2v4M10 15l1-6 4 3 3 1M8 10l3-1"/>',clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',layers:'<path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>',back:'<path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>',signal:'<path d="M2 20h.01M7 20v-4M12 20v-8M17 20V8M22 4v16"/>',chart:'<path d="M3 3v18h18"/><path d="M7 15v3M11 11v7M15 7v11M19 12v6"/>',globe:'<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/>',in:'<path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/>',out:'<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',file:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/>',route:'<circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/>',src:'<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>',phone:'<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/>',tab:'<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M12 18h.01"/>',pc:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',dev:'<rect x="2" y="4" width="13" height="10" rx="1.5"/><rect x="16" y="8" width="6" height="12" rx="1.5"/><path d="M6 18h6"/>'};
+const svg=(n,s)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"${s?` style="${s}"`:''} aria-hidden="true">${I[n]}</svg>`;
+let DAYS=ls.get('rushd_stats_days');DAYS=DAYS==null?30:Number(DAYS);if(![0,7,30,90,365].includes(DAYS))DAYS=30;
+let TOK=ss.get('rushd_mtok'),R=null,timer=null,step=1;
+const regionName=(()=>{try{const d=new Intl.DisplayNames(['ar'],{type:'region'});return c=>{try{return d.of(c)}catch(e){return c}}}catch(e){return c=>c}})();
+const dur=s=>{s=Number(s)||0;if(s<60)return s+' ث';const m=Math.floor(s/60),r=s%60;if(m<60)return m+' د'+(r?' '+r+' ث':'');return Math.floor(m/60)+' س '+(m%60)+' د'};
+
+/* theme */
+const thL=()=>{$('thmL').textContent=document.documentElement.dataset.theme==='dark'?'الوضع النهاري':'الوضع الليلي'};thL();
+$('thm').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;ls.set('rushd-theme',t);thL();if(R)draw()};
+
+/* server status */
+rpc('rushdPing',[]).then(d=>{$('srv').innerHTML='<span class="dot ok"></span><span>خادم الإحصاءات متصل</span>'}).catch(e=>{$('srv').innerHTML='<span class="dot no"></span><span>'+esc(/غير مسموح/.test(e.message)?'خادم الإحصاءات لم يُحدَّث لدعم رُشد بعد':'تعذّر الوصول إلى خادم الإحصاءات')+'</span>'});
+
+/* login */
+const showLogin=m=>{$('dash').hidden=true;$('out').hidden=true;$('login').hidden=false;if(m){$('lm').className='msg';$('lm').textContent=m}setTimeout(()=>$('uid').focus(),50)};
+$('lf').addEventListener('submit',e=>{e.preventDefault();const id=$('uid').value.trim(),pin=$('pin').value.trim(),otp=$('otp').value.trim();
+ if(!id||!pin){$('lm').className='msg';$('lm').textContent='أدخل اسم الدخول والرمز السري.';return}
+ if(step===2&&!/^\d{6}$/.test(otp)){$('lm').className='msg';$('lm').textContent='أدخل رمز التحقق المكوّن من 6 أرقام.';return}
+ $('lb').disabled=true;$('lm').className='msg ok';$('lm').textContent='جارٍ التحقق…';
+ rpc('login',[id,pin,step===2?otp:'',ls.get('rushd_mdev')||'']).then(d=>{TOK=d.token;ss.set('rushd_mtok',TOK);if(d.device&&$('rem').checked)ls.set('rushd_mdev',d.device);$('pin').value='';$('otp').value='';step=1;$('fOtp').hidden=true;start()})
+ .catch(err=>{const m=String(err.message||'');if(m.indexOf('OTP_REQUIRED')===0){step=2;$('fOtp').hidden=false;$('lm').className='msg ok';$('lm').textContent='أُرسل رمز التحقق إلى: '+(m.split('|')[1]||'وسيلتك المسجلة');$('lb').textContent='تأكيد الدخول';$('otp').focus()}else{$('lm').className='msg';$('lm').textContent=m}})
+ .finally(()=>{$('lb').disabled=false})});
+$('out').onclick=()=>{const t=TOK;TOK=null;ss.set('rushd_mtok',null);R=null;clearInterval(timer);if(t)rpc('logout',[t]).catch(()=>{});$('lb').textContent='دخول';showLogin('سُجّل خروجك.')};
+
+/* dashboard */
+document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{DAYS=Number(b.dataset.d);ls.set('rushd_stats_days',DAYS);load()});
+$('rf').onclick=()=>load();
+const start=()=>{$('login').hidden=true;$('dash').hidden=false;$('out').hidden=false;load();clearInterval(timer);timer=setInterval(()=>{if(document.visibilityState==='visible')load(true)},60000)};
+function load(quiet){
+ document.querySelectorAll('[data-d]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.d)===DAYS)));
+ if(!quiet&&!R)$('body').innerHTML='<div class="kpis">'+Array(8).fill('<div class="k"><div class="skel" style="height:40px;width:40px"></div><div class="skel" style="height:30px;margin-top:12px;width:60%"></div><div class="skel" style="margin-top:8px;width:80%"></div></div>').join('')+'</div>';
+ rpc('visitorReportSrc',[TOK,DAYS,'rushd']).then(d=>{R=d;draw();$('upd').textContent='آخر تحديث: '+new Date().toLocaleTimeString('ar-SA-u-nu-latn',{hour:'2-digit',minute:'2-digit'})})
+ .catch(e=>{const m=String(e.message||'');if(/انتهت الجلسة|سجّل الدخول/.test(m)){TOK=null;ss.set('rushd_mtok',null);clearInterval(timer);showLogin(m);return}
+  $('body').innerHTML='<div class="err"><b>تعذّر جلب الإحصاءات.</b><br>'+esc(/غير مسموح/.test(m)?'خادم مسار لم يُحدَّث بعد لدعم تقرير منصة رُشد (التحديث 2.48.55 بانتظار النشر). ستظهر الأرقام هنا تلقائيًا بعد النشر.':m)+'</div>'})}
+const rows=(L,key,val,sub)=>L&&L.length?'<div class="rows">'+(()=>{const mx=Math.max(1,...L.map(x=>x[val]));return L.map(x=>`<div class="row"><span class="l" title="${esc(x[key])}">${esc(x[key])}</span><span class="t"><i style="width:${Math.max(3,Math.round(x[val]/mx*100))}%"></i></span><span class="n num">${N(x[val])}${sub?`<small>${esc(sub(x))}</small>`:''}</span></div>`).join('')})()+'</div>':'<div class="none">لا بيانات في هذه الفترة بعد.</div>';
+const card=(cls,c,ic,t,sm,body)=>`<section class="card ${cls}" style="--c:${c}"><h3><span class="hi">${svg(ic)}</span>${esc(t)}${sm?`<small>${esc(sm)}</small>`:''}</h3>${body}</section>`;
+function draw(){const d=R;if(!d)return;const per={0:'اليوم',7:'آخر 7 أيام',30:'آخر 30 يومًا',90:'آخر 90 يومًا',365:'آخر سنة'}[d.days]||'';
+ const K=[['signal','#22C55E','متواجدون الآن',N(d.online),'',1],['users','#0E7A73','زائر فريد',N(d.visitors),per],['plus','#D4A02A','زائر جديد',N(d.newVisitors),d.visitors?Math.round(d.newVisitors/d.visitors*100)+'% من الزوار':''],['walk','#0E4E45','جلسة تصفح',N(d.sessions),''],['eye','#2F9E8F','مشاهدة صفحة',N(d.views),''],['clock','#B8860B','متوسط مدة الجلسة',dur(d.avgDur),''],['layers','#7A5C1E','صفحات لكل جلسة',String(d.perSession||0),''],['back','#B45309','نسبة الارتداد',(d.bounce||0)+'%','جلسات بصفحة واحدة']];
+ const kp='<div class="kpis">'+K.map(k=>`<div class="k" style="--c:${k[1]}"><div class="ki">${svg(k[0])}</div>${k[5]?'<span class="live dot ok" aria-hidden="true"></span>':''}<b class="num">${esc(k[3])}</b><span>${esc(k[2])}</span>${k[4]?`<small>${esc(k[4])}</small>`:''}</div>`).join('')+'</div>';
+ const dv=d.devices||{},dt=(dv.m||0)+(dv.t||0)+(dv.d||0)||1,pc=x=>Math.round((x||0)/dt*100);
+ const devs=`<div class="devs">${[['phone','جوال',dv.m],['pc','كمبيوتر',dv.d],['tab','جهاز لوحي',dv.t]].map(x=>`<div class="dv">${svg(x[0])}<b class="num">${pc(x[2])}%</b><span>${esc(x[1])} · <span class="num">${N(x[2])}</span></span></div>`).join('')}</div>`;
+ const cs=d.countries||[];const ctot=cs.reduce((a,c)=>a+c.n,0)||1;
+ const cc=cs.length?`<div class="cc">${(()=>{const mx=Math.max(1,...cs.map(c=>c.n));return cs.map(c=>{const ok=/^[A-Z]{2}$/.test(c.cc)&&c.cc!=='IL';const nm=ok?regionName(c.cc):'غير معروفة';return `<div class="row">${ok?`<img class="flag" src="flags/${c.cc.toLowerCase()}.svg" alt="" loading="lazy">`:'<span class="flag unk" aria-hidden="true">?</span>'}<span class="l" title="${esc(nm)}">${esc(nm)}</span><span class="t"><i style="width:${Math.max(3,Math.round(c.n/mx*100))}%"></i></span><span class="n num">${N(c.n)}<small>${Math.round(c.n/ctot*100)}% · ${N(c.views)} مشاهدة</small></span></div>`}).join('')})()}</div>`:'<div class="none">لا بيانات في هذه الفترة بعد.</div>';
+ const pages=rows(d.pages,'k','n',x=>N(x.u)+' زائر · '+dur(x.avg));
+ $('body').innerHTML=kp+'<div class="grid">'+
+  card('','#0E7A73','chart','الزيارات عبر الوقت',d.days===0?'حسب الساعة':'حسب اليوم','<svg class="chart" id="ch" role="img" aria-label="مخطط الزيارات والزوار"></svg><div class="lg2"><span><i style="background:var(--em2)"></i>المشاهدات</span><span><i style="background:var(--gold2)"></i>الزوار</span></div>')+
+  card('s8','#0E4E45','globe','الدول',cs.length+' دولة',cc)+
+  card('s4','#B8860B','dev','الأجهزة','',devs+'<div style="margin-top:14px">'+rows(Object.entries(d.sources||{}).map(([k,n])=>({k:k==='rushd'?'منصة رُشد':k,n})),'k','n')+'</div>')+
+  card('s6','#7A5C1E','src','من أين جاء الزوار','',rows(d.refs,'k','n'))+
+  card('s6','#2F9E8F','file','أكثر الصفحات قراءة','المشاهدات · الزوار · متوسط البقاء',pages)+
+  card('s4','#0E7A73','in','صفحات الدخول','',rows(d.entries,'k','n'))+
+  card('s4','#B45309','route','إلى أين انتقلوا','',rows(d.flows,'k','n'))+
+  card('s4','#6B4E16','out','صفحات الخروج','',rows(d.exits,'k','n'))+'</div>';
+ chart()}
+let ro=null;
+function chart(){const el=$('ch');if(!el)return;const S=(R.series||[]);const W=el.clientWidth||600,H=el.clientHeight||280,pl=8,pr=8,pt=12,pb=28;
+ if(!S.length){el.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle" fill="currentColor" opacity=".6" font-size="14">لا بيانات في هذه الفترة بعد</text>`;return}
+ const mx=Math.max(1,...S.map(s=>s.views)),n=S.length,gw=(W-pl-pr)/n,bw=Math.max(2,Math.min(22,gw*.36)),y=v=>pt+(H-pt-pb)*(1-v/mx);
+ const cs=getComputedStyle(document.documentElement),c1=cs.getPropertyValue('--em2').trim(),c2=cs.getPropertyValue('--gold2').trim(),ln=cs.getPropertyValue('--line').trim(),mu=cs.getPropertyValue('--mute').trim();
+ let g='';for(let i=0;i<=4;i++){const yy=pt+(H-pt-pb)*i/4;g+=`<line x1="${pl}" x2="${W-pr}" y1="${yy}" y2="${yy}" stroke="${ln}" stroke-dasharray="3 4"/><text x="${W-pr}" y="${yy-3}" text-anchor="end" font-size="10.5" fill="${mu}">${N(Math.round(mx*(1-i/4)))}</text>`}
+ const every=Math.ceil(n/Math.max(1,Math.floor(W/56)));
+ S.forEach((s,i)=>{const x=W-pr-gw*(i+.5);const lab=R.days===0?s.k+':00':s.k.slice(5).replace('-','/');
+  g+=`<g><title>${esc(lab)}: ${N(s.views)} مشاهدة · ${N(s.visitors)} زائر</title><rect x="${x-bw-1}" y="${y(s.visitors)}" width="${bw}" height="${H-pb-y(s.visitors)}" rx="3" fill="${c2}"/><rect x="${x+1}" y="${y(s.views)}" width="${bw}" height="${H-pb-y(s.views)}" rx="3" fill="${c1}"/></g>`;
+  if(i%every===0)g+=`<text x="${x}" y="${H-8}" text-anchor="middle" font-size="10.5" fill="${mu}" direction="ltr">${esc(lab)}</text>`});
+ el.setAttribute('viewBox',`0 0 ${W} ${H}`);el.innerHTML=g;
+ if(!ro)ro=new ResizeObserver(()=>{const e=$('ch');if(R&&e&&Math.abs((e.clientWidth||0)-(e._w||0))>4)chart()});if(el._w==null){ro.disconnect();ro.observe(el)}el._w=W}
+if(TOK)start();else showLogin();
+}
+</script>
+</body>
+</html>
